@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>¡Tienes una sorpresa!</title>
+<style>
+body{
+    text-align:center;
+    font-family:Arial;
+    background:#ffe6f2;
+}
+#pinata{
+    width:300px;
+    cursor:pointer;
+}
+</style>
+</head>
+<body>
+
+<h1>🎉 ¡Rompe la piñata! 🎉</h1>
+
+<img id="pinata" src="pinata.png">
+
+<script>
+let golpes = 0;
+
+document.getElementById("pinata").onclick = function(){
+
+    golpes++;
+
+    if(golpes >= 10){
+        document.body.innerHTML = `
+        <h1>🎁 ¡Felicidades!</h1>
+        <img src="certificado.jpg" width="800">
+        `;
+    }
+}
+</script>
+
+</body>
+</html>
